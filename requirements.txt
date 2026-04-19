@@ -1,0 +1,9 @@
+pip install \
+langchain==0.1.20 \
+langchain-community==0.0.38 \
+chromadb==0.4.24 \
+openai \
+requests \
+beautifulsoup4 \
+sentence-transformers \
+tqdm
